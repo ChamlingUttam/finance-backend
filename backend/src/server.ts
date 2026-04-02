@@ -1,6 +1,6 @@
+import "dotenv/config"
 import { dbConnect } from './db/db'
 import express from 'express'
-import "dotenv/config"
 import UserRouter from './routes/user.route'
  
 const PORT = Number (process.env.PORT) || 5000

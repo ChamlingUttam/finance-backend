@@ -4,7 +4,7 @@ import mongoose from "mongoose";
 
 export const generateToken = async(id:mongoose.Types.ObjectId,res:Response)=>{
     const token = jwt.sign(
-        {id},
+        {userId :id.toString()},
         process.env.JWT_SECRET_KEY as string,
         {expiresIn:"7d"},)
 
