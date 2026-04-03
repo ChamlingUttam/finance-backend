@@ -10,6 +10,7 @@ UserRouter.post('/register',protectedRoute,isAdmin,register)
 UserRouter.post('/login',login)
 UserRouter.post('/logout',logout)
 
+
 export default UserRouter
 
 

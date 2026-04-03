@@ -9,15 +9,18 @@
 # #     "password": "12345678"
 # # }
 
+
+
 ## register admin can only create user
 POST http://localhost:5000/api/user/register
 Content-Type: application/json
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUxNDUyNDUsImV4cCI6MTc3NTc1MDA0NX0.TeYZUNj5YlDxcuMNH36q8WT5UyjfN5-f2x4iDG7uZOA
 
 {
-    "name": "test admin",
-    "email": "testadmin@gmail.com",
-    "password": "12345678"
+    "name": "testing ",
+    "email": "testing@gmail.com",
+    "password": "12345678",
+    "role":"viewer"
 }
 
 
@@ -31,5 +34,42 @@ Content-Type: application/json
     "email": "admin@gmail.com",
     "password": "admin123"
 }
+
+
+### 
+
+POST http://localhost:5000/api/user/login
+Content-Type: application/json
+
+{
+    "email": "testing@gmail.com",
+    "password": "12345678"
+}
+
+# POST http://localhost:5000/api/user/login
+# Content-Type: application/json
+
+# {
+#     "email": "john@gmail.com",
+#     "password": "12345678"
+# }
+
+
+
+
+
 ### for logout
 POST http://localhost:5000/api/user/logout
+
+
+
+
+### for update roels and status
+
+PUT http://localhost:5000/api/admin/update/69cf6b8feca9a0ceafbb01c0
+Content-Type: application/json
+
+{
+  "role": "analyst",
+  "status": "active"
+}

@@ -2,12 +2,17 @@ import "dotenv/config"
 import { dbConnect } from './db/db'
 import express from 'express'
 import UserRouter from './routes/user.route'
+import cookieParser from 'cookie-parser'
+import adminRouter from './routes/admin.route'
  
 const PORT = Number (process.env.PORT) || 5000
 const app = express()
 
 app.use(express.json())
+app.use(cookieParser())
 app.use('/api/user',UserRouter)
+app.use('/api/admin',adminRouter)
+
 
 dbConnect()
 app.listen(PORT,()=>{
