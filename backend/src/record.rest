@@ -1,0 +1,52 @@
+POST http://localhost:5000/api/records/create
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUyMzI4MzEsImV4cCI6MTc3NTgzNzYzMX0.pGHdEL1r6_S6BRHAAS4WNw0vmAJLh12DTB-tsuFB1SE
+
+{
+  "amount": 300,
+  "type": "expense",
+  "category": "apple",
+  "date": "2025-06-01",
+  "note": "fruit",
+  "user":"69ce8a2c3628169649778fdf1"
+}
+
+
+###
+to getRecord for respective user
+GET http://localhost:5000/api/records/getRecordAll
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNmNmI4ZmVjYTlhMGNlYWZiYjAxYzAiLCJpYXQiOjE3NzUzMTMwOTIsImV4cCI6MTc3NTkxNzg5Mn0.sN7Fi2Ge7FFibv3M0mi3K9FS3k3TiD4IIa3sZbC4qYo
+
+### to get record using filter by admin and analyst
+### by userID
+GET http://localhost:5000/api/records/filter?userId=69cf6b8feca9a0ceafbb01c0
+Authorization: Bearer <admin_or_analyst_token>
+
+### by userId and category or type
+GET http://localhost:5000/api/records/filter?userId=69cf6b8feca9a0ceafbb01c0&type=expense
+Authorization: Bearer <admin_or_analyst_token>
+
+
+
+### for admin to delete records or account of user
+
+### delete only record of user
+DELETE http://localhost:5000/api/records/delete-user/69cf6b8feca9a0ceafbb01c0?deleteRecords=true
+Authorization: Bearer 
+
+### delete only existing user
+# delete account only
+DELETE http://localhost:5000/api/records/delete-user/69cf6b8feca9a0ceafbb01c0?deleteAccount=true
+Authorization: Bearer 
+
+
+### for update by admin or analyst
+PUT http://localhost:5000/api/records/update/69cf6b8feca9a0ceafbb01c0
+Content-Type: application/json
+Authorization: Bearer <admin_or_analyst_token>
+
+{
+    "amount": 500,
+    "note": "updated note"
+}
+
