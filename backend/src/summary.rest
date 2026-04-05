@@ -1,0 +1,34 @@
+
+### 1. Get summary of ALL users (admin/analyst only)
+GET http://localhost:5000/api/dashboard/summary
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg
+
+###
+
+### 2. Get summary of specific user (admin/analyst only)
+GET http://localhost:5000/api/dashboard/summary?userId=69ce8a2c3628169649778fd1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg
+
+###
+
+### 3. Get category totals (no quotes around value)
+GET http://localhost:5000/api/dashboard/category-totals
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg
+
+###
+
+### 4. Get recent activity
+GET http://localhost:5000/api/dashboard/recent
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg
+
+###
+
+### 5. Get monthly trends
+GET http://localhost:5000/api/dashboard/monthly-trends
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg
+
+###
+
+### 6. Get weekly trends
+GET http://localhost:5000/api/dashboard/weekly-trends
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg

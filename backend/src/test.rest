@@ -14,11 +14,23 @@
 ## register admin can only create user
 POST http://localhost:5000/api/user/register
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUxNDUyNDUsImV4cCI6MTc3NTc1MDA0NX0.TeYZUNj5YlDxcuMNH36q8WT5UyjfN5-f2x4iDG7uZOA
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg
 
 {
-    "name": "testing ",
-    "email": "testing@gmail.com",
+    "name": "test1 ",
+    "email": "test1@gmail.com",
+    "password": "12345678",
+    "role":"viewer"
+}
+
+###
+POST http://localhost:5000/api/user/register
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg
+
+{
+    "name": "test2 ",
+    "email": "test2@gmail.com",
     "password": "12345678",
     "role":"viewer"
 }
@@ -42,7 +54,7 @@ POST http://localhost:5000/api/user/login
 Content-Type: application/json
 
 {
-    "email": "testing@gmail.com",
+    "email": "test1@gmail.com",
     "password": "12345678"
 }
 

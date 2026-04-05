@@ -1,15 +1,47 @@
+### creating records for test1 and test2
 POST http://localhost:5000/api/records/create
-Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUyMzI4MzEsImV4cCI6MTc3NTgzNzYzMX0.pGHdEL1r6_S6BRHAAS4WNw0vmAJLh12DTB-tsuFB1SE
 
-{
-  "amount": 300,
-  "type": "expense",
-  "category": "apple",
-  "date": "2025-06-01",
-  "note": "fruit",
-  "user":"69ce8a2c3628169649778fdf1"
-}
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OWNlOGEyYzM2MjgxNjk2NDk3NzhmZDEiLCJpYXQiOjE3NzUzNzI2MTUsImV4cCI6MTc3NTk3NzQxNX0.2NKih9Ww4IJ3vys1ETxtNDl1FXigfxk8kdgPeAAXOAg
+
+# {
+#   "amount": 400,
+#   "type": "expense",
+#   "category": "meat",
+#   "date": "2025-06-01",
+#   "note": "fruit",
+#   "user":"69d2096071d09ecb832c5e8e"
+# }
+
+# {
+#    "amount": 1000,
+#    "type": "income",
+#    "category": "deleviry",
+#    "date": "2025-06-01",
+#    "note": "fruit",
+#    "user":"69d2096071d09ecb832c5e8e"
+#  }
+
+
+
+
+# {
+#    "amount": 18000,
+#    "type": "income",
+#    "category": "salary",
+#    "date": "2025-06-01",
+#    "note": "fruit",
+#    "user":"69d2098671d09ecb832c5e92"
+#  }
+
+# {
+#    "amount": 1500,
+#    "type": "expense",
+#    "category": "school fee",
+#    "date": "2025-06-01",
+#    "note": "fruit",
+#    "user":"69d2098671d09ecb832c5e92"
+#  }
 
 
 ###
